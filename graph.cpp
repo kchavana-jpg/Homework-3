@@ -13,8 +13,11 @@
 // ---------------------------------------------------------------------------
 
 int addActor(Graph& g, const std::string& name) {
-    (void)g; (void)name;  // TODO
-    return 0;
+    auto it find name;
+    if (it != ) return it->second;
+    int id = g.actorName.size()
+
+    return id;
 }
 
 int findActor(const Graph& g, const std::string& name) {

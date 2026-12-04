@@ -11,20 +11,34 @@
 // ---------------------------------------------------------------------------
 
 void enqueue(Queue& q, int value) {
-    (void)q; (void)value;  // TODO
+    int cap = static_cast<int>(q.data.size());
+    if (q.count == cap) {
+        int newCap = (cap == 0) ? 8 : cap * 2;
+        std::vector<int> next(newCap);
+        for (int i = 0; i < q.count; ++i) {
+            next[i] = q.data[(q.front + i) % cap];
+        }
+        q.data.swap(next);
+        q.front = 0;
+        cap = newCap;
+    }
+    q.data[(q.front + q.count) % cap] = value;
+    ++q.count;
 }
 
 int dequeue(Queue& q) {
-    (void)q;  // TODO
-    return 0;
+    int value = q.data[q.front];
+    q.front = (q.front + 1) % static_cast<int>(q.data.size());
+    --q.count;
+    return value;
 }
 
 bool isEmpty(const Queue& q) {
-    (void)q;  // TODO
-    return false;
+    return q.count == 0;
 }
 
 void clearQueue(Queue& q) {
-    (void)q;  // TODO
+    q.front = 0;
+    q.count = 0;
 }
 
