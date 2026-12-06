@@ -1,6 +1,6 @@
 // CSE 101 Programming Assignment: Six Degrees of Kevin Bacon
-// Name:
-// CruzID:
+// Name: Kasom C  
+// CruzID:2102651
 //
 // Implement every function declared in graph.h. You may add your own helper
 // functions, but mark them static. Do not use std::queue, std::deque, or

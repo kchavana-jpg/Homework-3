@@ -1,6 +1,6 @@
 // CSE 101 Programming Assignment: Six Degrees of Kevin Bacon
-// Name:
-// CruzID:
+// Name: Kasom C  
+// CruzID:2102651
 //
 // Implement every function declared in queue.h: a queue stored in a circular
 // buffer (Section 3). You may add your own helper functions, but mark them static.
